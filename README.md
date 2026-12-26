@@ -57,6 +57,14 @@
 
 <br>
 
+<h2 align="center">🏆 OPEN SOURCE ACHIEVEMENTS</h2>
+
+<p align="center">
+  <a href="https://cloud.layer5.io/user/10295b77-252e-4c0b-ad6a-cc7be2cc55d6?tab=badges&amp;badge=first-design">
+    <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" width="140" alt="Layer5 Design Pioneer" />
+  </a>
+</p>
+
 <!-- TECH STACK -->
 
 <h2 align="center">⚙️ TECH ARSENAL</h2>
